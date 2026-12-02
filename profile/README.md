@@ -40,11 +40,12 @@ A localized build of the Zed editor with a fully automated AI translation pipeli
 - **[discuz-410](https://github.com/WenYin-Community/discuz-410)** — Community-maintained Discuz! fork updated for modern PHP environments.
 - **[discuz-2.5-sp1-php85](https://github.com/WenYin-Community/discuz-2.5-sp1-php85)** — Classic Discuz! 2.5F SP1 BBS ported to PHP 8.5 + MySQL 5.7.
 
-**Localization**
+**Localization & translation**
 
 - **[NsCDE](https://github.com/WenYin-Community/NsCDE)** — Simplified Chinese localization of the NsCDE desktop environment.
 - **[sourcebans180](https://github.com/WenYin-Community/sourcebans180)** — Chinese-localized SourceBans++ web theme built on Microsoft Fluent Design.
 - **[Sourcemod-Plugins-Chinese](https://github.com/WenYin-Community/Sourcemod-Plugins-Chinese)** — SourceMod plugins for Chinese language support.
+- **[Index-Translate](https://github.com/WenYin-Community/Index-Translate)** — Full project copy with a Cloudflare Workers translation proxy (API-key auth + SSE streaming).
 
 **Themes & desktop**
 
@@ -52,9 +53,18 @@ A localized build of the Zed editor with a fully automated AI translation pipeli
 - **[Lavanda-kde-theme](https://github.com/WenYin-Community/Lavanda-kde-theme)** — Clean and concise KDE Plasma 6 theme.
 - **[Lavanda-gtk-theme](https://github.com/WenYin-Community/Lavanda-gtk-theme)** — Elegant GTK 2/3/4 and GNOME Shell theme.
 
-**System & virtualization**
+**Wayland & system**
 
+- **[NsCDE-Wayland](https://github.com/WenYin-Community/NsCDE-Wayland)** — Run the original FvwmScript NsCDE ecosystem unmodified on the stock labwc compositor (Wayland-native, no Xwayland, no fork).
 - **[open-vm-tools-wayland](https://github.com/WenYin-Community/open-vm-tools-wayland)** — open-vm-tools branch with a native Wayland backend (copy/paste, drag & drop, file transfer).
+- **[wayfire](https://github.com/WenYin-Community/wayfire)** — Mirror of the modular, extensible Wayland compositor.
+- **[networkmgr](https://github.com/WenYin-Community/networkmgr)** — Mirror of the Python GTK3 network manager for FreeBSD / GhostBSD.
+
+**Developer tools**
+
+- **[zed-sync](https://github.com/WenYin-Community/zed-sync)** — Bidirectional Zed settings and extension-list sync for GitHub Gist and WebDAV, with a native Tauri window and platform installers.
+- **[deveco-code-linux](https://github.com/WenYin-Community/deveco-code-linux)** — Linux x64 build of DevEco Code for HarmonyOS development with the official Command Line Tools.
+- **[dsh-purge](https://github.com/WenYin-Community/dsh-purge)** — Community mirror preserving branches, tags and full history after upstream removal.
 
 **Web & templates**
 
