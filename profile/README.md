@@ -29,6 +29,7 @@ A localized build of the Zed editor with a fully automated AI translation pipeli
 | [homebrew-zedg](https://github.com/WenYin-Community/homebrew-zedg) | macOS Homebrew tap |
 | [zed-globalization](https://github.com/WenYin-Community/zed-globalization) | AUR / COPR packaging source |
 | [hokeshi-pkgs](https://github.com/WenYin-Community/hokeshi-pkgs) | Personal RPM & Pacman package repository |
+| [xapps](https://github.com/WenYin-Community/xapps) | Single-package deb / rpm / AppImage builds for superlight, velocitty and unfold (amd64 + arm64; per-project releases, daily upstream tag checks) |
 
 ## 🛠 Other Projects
 
